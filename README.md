@@ -15,4 +15,4 @@ A Qedran library for reading and writing TCP segments over IPv4 and IPv6. The in
 
 **Planning stage.** This repository contains design and acceptance criteria. No executable, verified library or release is available yet.
 
-Use [rattler-ip](https://github.com/glebvmx/rattler-ip) for address types and checksum arithmetic. TCP connections and local sockets are outside [Qedran NOS](https://github.com/glebvmx/rattler-nos) 0.2.0. Transit tests do not establish TCP interoperability.
+Use [IP Prefix](https://github.com/glebvmx/rattler-ip) for address types and checksum arithmetic. TCP connections and local sockets are outside [Qedran NOS](https://github.com/glebvmx/rattler-nos) 0.2.0. Transit tests do not establish TCP interoperability.

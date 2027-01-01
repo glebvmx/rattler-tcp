@@ -1,4 +1,4 @@
-# rattler-tcp roadmap
+# TCP roadmap
 
 [Overview](README.md) · [Next task](HANDOFF.md)
 
@@ -22,7 +22,7 @@
 
 ## Acceptance for the first library release
 
-- [ ] Publish a Bazel module named `rattler_tcp` with an external consumer example. Pin every dependency by version, source revision and digest. Keep clocks, sockets and operating system calls outside the protocol library.
+- [ ] Publish a Bazel module named `tcp` with an external consumer example. Pin every dependency by version, source revision and digest. Keep clocks, sockets and operating system calls outside the protocol library.
 - [ ] Specify public input limits and errors. Check contracts with AnTT and retain at least one deliberately false contract that fails at its stated goal. Document assumptions and unproved properties.
-- [ ] Run the same valid and rejected inputs through Rattler and an independent Go reference. Compare bytes, outcomes and state changes where applicable. Keep deterministic vectors, fuzz regressions and benchmark inputs.
+- [ ] Run the same valid and rejected inputs through Qedran and an independent Go reference. Compare bytes, outcomes and state changes where applicable. Keep deterministic vectors, fuzz regressions and benchmark inputs.
 - [ ] Run portable checks on GitHub and proof checks in an isolated test environment after independent review of the exact revision. Record revision, logs, one versioned archive and its SHA-256. Verify the archived consumer before claiming compatibility.
