@@ -9,7 +9,7 @@
 
 Design only. No properties of this library have been proved yet. Full compiler correctness remains open.
 
-[Русский](README.ru.md) · [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
+[Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
 
 A Qedran library for reading and writing TCP segments over IPv4 and IPv6. The initial work covers packets and options. Connection management has its own later milestones.
 
